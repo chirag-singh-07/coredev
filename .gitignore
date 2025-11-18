@@ -1,0 +1,55 @@
+# Dependencies
+/node_modules
+
+# Production
+/.next
+/out
+/build
+
+# Static files generated
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env files
+.env
+.env*.local
+
+# Next.js Build Cache
+.next/
+.cache/
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Optional
+.eslintcache
+
+# Logs
+logs
+*.log
+logs/*.log
+
+# Lockfiles (if switching between package managers)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# MacOS
+*.DS_Store
+
+# Windows
+ehthumbs.db
